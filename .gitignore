@@ -1,0 +1,16 @@
+# Visual Studio / MSBuild 빌드 산출물
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.ilk
+*.pdb
+*.exe
+*.log
+*.tlog
+*.vcxproj.user
+
+# 실행 중 생성/갱신되는 대상 데이터 (실행 시 자동 생성됨)
+data/

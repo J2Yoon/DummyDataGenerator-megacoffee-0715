@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Models">
+      <UniqueIdentifier>{d1d1d1d1-0001-4d1d-9d1d-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Json">
+      <UniqueIdentifier>{d1d1d1d1-0002-4d1d-9d1d-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Repositories">
+      <UniqueIdentifier>{d1d1d1d1-0003-4d1d-9d1d-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Generators">
+      <UniqueIdentifier>{d1d1d1d1-0004-4d1d-9d1d-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Views">
+      <UniqueIdentifier>{d1d1d1d1-0005-4d1d-9d1d-000000000005}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Models\OrderStatus.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Models\Sample.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Models\Order.h">
+      <Filter>Models</Filter>
+    </ClInclude>
+    <ClInclude Include="Json\JsonValue.h">
+      <Filter>Json</Filter>
+    </ClInclude>
+    <ClInclude Include="Json\JsonIO.h">
+      <Filter>Json</Filter>
+    </ClInclude>
+    <ClInclude Include="Repositories\ISampleRepository.h">
+      <Filter>Repositories</Filter>
+    </ClInclude>
+    <ClInclude Include="Repositories\IOrderRepository.h">
+      <Filter>Repositories</Filter>
+    </ClInclude>
+    <ClInclude Include="Repositories\JsonSampleRepository.h">
+      <Filter>Repositories</Filter>
+    </ClInclude>
+    <ClInclude Include="Repositories\JsonOrderRepository.h">
+      <Filter>Repositories</Filter>
+    </ClInclude>
+    <ClInclude Include="Generators\DummySampleGenerator.h">
+      <Filter>Generators</Filter>
+    </ClInclude>
+    <ClInclude Include="Generators\DummyOrderGenerator.h">
+      <Filter>Generators</Filter>
+    </ClInclude>
+    <ClInclude Include="Views\ConsoleView.h">
+      <Filter>Views</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Json\JsonValue.cpp">
+      <Filter>Json</Filter>
+    </ClCompile>
+    <ClCompile Include="Json\JsonIO.cpp">
+      <Filter>Json</Filter>
+    </ClCompile>
+    <ClCompile Include="Repositories\JsonSampleRepository.cpp">
+      <Filter>Repositories</Filter>
+    </ClCompile>
+    <ClCompile Include="Repositories\JsonOrderRepository.cpp">
+      <Filter>Repositories</Filter>
+    </ClCompile>
+    <ClCompile Include="Generators\DummySampleGenerator.cpp">
+      <Filter>Generators</Filter>
+    </ClCompile>
+    <ClCompile Include="Generators\DummyOrderGenerator.cpp">
+      <Filter>Generators</Filter>
+    </ClCompile>
+    <ClCompile Include="Views\ConsoleView.cpp">
+      <Filter>Views</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
